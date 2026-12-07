@@ -1,0 +1,5 @@
+scenario,efficiency_pct,largest_component_pct
+Integrated network,100,99.7
+No rapid transit,85.5,99.7
+No walking transfers (modes not integrated),57.9,98.6
+No buses,1.7,8.7

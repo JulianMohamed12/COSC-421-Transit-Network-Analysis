@@ -1,0 +1,9 @@
+variant,trips,nodes,edges,transfer_edges,mean_travel_min,betweenness_spearman,top15_overlap_pct,top_stop,eff_after_top10_pct,eff_after_random10_pct,eff_no_transfers_pct,eff_no_rapid_pct
+"Baseline (Wed, 400 m, no wait)",25705,8657,15391,5399,66.6,1,100,Lougheed Town Centre Station,88.1,98.5,57.9,85.5
+Walk radius 0 m,25705,8657,14378,4386,69.3,0.916,87,Lougheed Town Centre Station,90.5,98.4,60.9,88.9
+Walk radius 200 m,25705,8657,14662,4670,67.4,0.959,87,Lougheed Town Centre Station,89,98.4,59.3,87
+Walk radius 600 m,25705,8657,16558,6566,66.2,0.988,93,Lougheed Town Centre Station,87.9,98.6,57.4,85.1
+Walk radius 800 m,25705,8657,18068,8076,65.9,0.982,93,Lougheed Town Centre Station,87.7,98.7,57.1,84.9
+Saturday service,19384,8323,14615,5346,67.7,0.816,40,Lougheed Town Centre Station,93.5,98.8,56.3,87.6
+Sunday service,17302,8153,14400,5340,64.9,0.816,40,Lougheed Town Centre Station,93.3,99.1,57.3,88.3
+With waiting time,25705,8657,15391,5399,75.8,0.846,80,Columbia Station,87.4,98.5,66.9,86.3

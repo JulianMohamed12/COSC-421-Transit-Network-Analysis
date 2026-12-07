@@ -1,0 +1,337 @@
+hub,stop_id,stop_name,dist_m
+22nd Street,99944,22nd Street Station,0
+22nd Street,3535,22nd Street Station @ Bay 3,16
+22nd Street,2252,22nd Street Station @ Bay 4,24
+22nd Street,2397,22nd Street Station @ Bay 5,40
+22nd Street,10929,22nd Street Station @ Unloading Only,58
+22nd Street,5989,22nd Street Station @ Bay 6,59
+22nd Street,6984,22nd Street Station @ Bay 7,82
+22nd Street,2203,22nd Street Station @ Bay 8,105
+29th Avenue,99938,29th Avenue Station,0
+29th Avenue,1832,29th Avenue Station @ Bay 1,37
+29th Avenue,11762,29th Avenue Station @ Bay 5,83
+29th Avenue,1065,29th Avenue Station @ Bay 3,100
+29th Avenue,12393,29th Avenue Station @ Bay 4,121
+Aberdeen,99906,Aberdeen Station,0
+Aberdeen,8604,Aberdeen Station @ Bay 1,15
+Aberdeen,8800,Aberdeen Station @ Bay 2,30
+Braid,99948,Braid Station,0
+Braid,8561,Braid Station @ Bay 3,17
+Braid,10564,Braid Station @ Bay 4,19
+Braid,8574,Braid Station @ Bay 5,21
+Braid,8552,Braid Station @ Bay 2,31
+Braid,8575,Braid Station @ Bay 6,38
+Braid,8573,Braid Station @ Bay 1,50
+Brentwood Town Centre,99921,Brentwood Town Centre Station,0
+Brentwood Town Centre,11874,Brentwood Station @ Bay 2,32
+Brentwood Town Centre,11876,Brentwood Station @ Bay 5,70
+Brentwood Town Centre,1401,Brentwood Station @ Bay 7,118
+Brentwood Town Centre,12567,Brentwood Station @ Bay 1,119
+Bridgeport,99907,Bridgeport Station,0
+Bridgeport,11268,Bridgeport Station @ Bay 11,11
+Bridgeport,11270,Bridgeport Station @ Bay 1 Unloading Only,11
+Bridgeport,11269,Bridgeport Station @ Bay 12,14
+Bridgeport,11253,Bridgeport Station @ Bay 10,46
+Bridgeport,11250,Bridgeport Station @ Bay 3,49
+Bridgeport,11267,Bridgeport Station @ Bay 9,69
+Bridgeport,11248,Bridgeport Station @ Bay 4,72
+Bridgeport,11266,Bridgeport Station @ Bay 8,85
+Bridgeport,11256,Bridgeport Station @ Bay 5,95
+Bridgeport,11246,Bridgeport Station @ Bay 7,105
+Bridgeport,11788,Bridgeport Station @ Bay 6,117
+Broadway-City Hall,99912,Broadway-City Hall Station,0
+Broadway-City Hall,12548,Broadway-City Hall Station @ Bay 3,81
+Broadway-City Hall,12960,Broadway-City Hall Station @ Bay 2,84
+Broadway-City Hall,12764,Eastbound W Broadway @ Ash St,134
+Broadway-City Hall,11088,Broadway-City Hall Station @ Bay 4,138
+Burquitlam,99927,Burquitlam Station,0
+Burquitlam,12209,Burquitlam Station @ Bay 1,23
+Burquitlam,12210,Burquitlam Station @ Bay 2,23
+Burquitlam,3155,Burquitlam Station @ Bay 5,27
+Burquitlam,12212,Burquitlam Station @ Bay 4,28
+Burquitlam,12211,Burquitlam Station @ Bay 3,70
+Burquitlam,3242,Burquitlam Station @ Bay 6,105
+Burrard,99933,Burrard Station,0
+Burrard,12375,Burrard Station @ Bay 5,28
+Burrard,8535,Burrard Station @ Bay 1,46
+Burrard,13039,Southbound Burrard St @ W Pender St,72
+Burrard,409,Burrard Station @ Bay 2,75
+Burrard,12681,Burrard Station @ Bay 6,110
+Burrard,31,Burrard Station @ Bay 7,124
+Capstan,99959,Capstan Station,0
+Capstan,8367,Capstan Station @ Bay 1,18
+Capstan,8366,Capstan Station @ Bay 3,64
+Capstan,8412,Capstan Station @ Bay 4,85
+Capstan,12766,Capstan Station @ Bay 2,146
+Columbia,99946,Columbia Station,0
+Columbia,8978,Columbia Station @ Bay 3,43
+Columbia,2354,Columbia Station @ Bay 1,52
+Columbia,2339,Columbia Station @ Bay 2,93
+Columbia,9197,Southbound 4th St @ Agnes St,134
+Commercial-Broadway,99917,Commercial-Broadway Station,0
+Commercial-Broadway,11606,Commercial-Broadway Station @ Bay 5,28
+Commercial-Broadway,11588,Commercial-Broadway Station @ Bay 1,53
+Commercial-Broadway,11589,Commercial-Broadway Station @ Bay 4,55
+Commercial-Broadway,8649,N Grandview Hwy @ Commercial Dr,58
+Commercial-Broadway,1231,Commercial-Broadway Station @ Bay 3,63
+Commercial-Broadway,8916,Northbound Commercial Dr @ N Grandview Hwy,102
+Commercial-Broadway,8913,Southbound Commercial Dr @ N Grandview Hwy,104
+Commercial-Broadway,972,Commercial-Broadway Station @ Bay 2,117
+Coquitlam Central,99930,Coquitlam Central Station,0
+Coquitlam Central,11229,Coquitlam Central Station @ Bay 13,103
+Coquitlam Central,3195,Coquitlam Central Station @ Bay 6,108
+Coquitlam Central,3204,Coquitlam Central Station @ Bay 7,119
+Coquitlam Central,3906,Coquitlam Central Station @ Bay 5,134
+Coquitlam Central,3533,Coquitlam Central Station @ Bay 8,140
+Coquitlam Central,12647,Coquitlam Central Station @ Bay 14,143
+Edmonds,99943,Edmonds Station,0
+Edmonds,10429,Edmonds Station @ Bay 7,32
+Edmonds,2630,Edmonds Station @ Bay 5,42
+Edmonds,2799,Edmonds Station @ Bay 4,45
+Edmonds,2692,Edmonds Station @ Bay 6,56
+Edmonds,2477,Edmonds Station @ Bay 3,60
+Edmonds,3023,Edmonds Station @ Bay 2,65
+Gateway,99950,Gateway Station,0
+Gateway,5844,Gateway Station @ Bay 3,32
+Gateway,5862,Gateway Station @ Bay 1,66
+Gateway,10884,Gateway Station @ Bay 2,99
+Gateway,11721,Northbound University Dr @ 107A Ave,143
+Gilmore,99920,Gilmore Station,0
+Gilmore,8673,Gilmore Station @ Bay 1,48
+Gilmore,9505,Gilmore Station @ Bay 2,113
+Gilmore,13082,Eastbound Lougheed Hwy @ Gilmore Ave,117
+Gilmore,8674,Gilmore Station @ Bay 3,126
+Granville,99934,Granville Station,0
+Granville,11535,Northbound Seymour St @ Dunsmuir St,44
+Granville,11525,Northbound Granville St @ Dunsmuir St,68
+Granville,11526,Southbound Granville St @ W Pender St,98
+Granville,190,Southbound Richards St @ Dunsmuir St,141
+Holdom,99922,Holdom Station,0
+Holdom,10017,Holdom Station @ Bay 5,41
+Holdom,8697,Holdom Station @ Bay 3,68
+Holdom,8683,Holdom Station @ Bay 1,83
+Holdom,10018,Holdom Station @ Bay 2,129
+Inlet Centre,99929,Inlet Centre Station,0
+Inlet Centre,12241,Inlet Centre Station @ Bay 1,100
+Inlet Centre,12240,Inlet Centre Station @ Bay 3,103
+Inlet Centre,12242,Inlet Centre Station @ Bay 2,127
+Joyce-Collingwood,99939,Joyce-Collingwood Station,0
+Joyce-Collingwood,11674,Joyce Station @ Bay 5,39
+Joyce-Collingwood,1736,Joyce Station @ Bay 1 Unload Only,50
+Joyce-Collingwood,10921,Joyce Station @ Bay 7,54
+Joyce-Collingwood,8563,Joyce Station @ Bay 6,55
+Joyce-Collingwood,1685,Joyce Station @ Bay 2,73
+Joyce-Collingwood,1801,Joyce Station @ Bay 4,78
+King Edward,99911,King Edward Station,0
+King Edward,10799,King Edward Station @ Bay 2,31
+King Edward,1586,King Edward Station @ Bay 1,41
+King Edward,423,King Edward Station @ Bay 4,63
+King Edward,1525,King Edward Station @ Bay 3 -,64
+King George,99952,King George Station,0
+King George,12155,King George Station @ Bay 4,34
+King George,5042,King George Station @ Bay 2,47
+King George,12916,King George Station @ Bay 1,85
+King George,12695,King George Station @ Bay 5,123
+Lafarge Lake-Douglas,99932,Lafarge Lake-Douglas Station,0
+Lafarge Lake-Douglas,12208,Lafarge Lake-Douglas Station @ Bay 1,28
+Lafarge Lake-Douglas,3908,Lafarge Lake-Douglas Station @ Bay 2,93
+Lake City Way,99924,Lake City Way Station,0
+Lake City Way,10028,Lake City Way Station @ Bay 3,48
+Langara-49th Avenue,99909,Langara-49th Avenue Station,0
+Langara-49th Avenue,994,Langara-49th Station @ Bay 4,17
+Langara-49th Avenue,10745,Langara-49th Station @ Bay 3,58
+Langara-49th Avenue,2051,Langara-49th Station @ Bay 2,61
+Langara-49th Avenue,11349,Langara-49th Station @ Bay 1,85
+Lansdowne,99905,Lansdowne Station,0
+Lansdowne,11388,Lansdowne Station @ Bay 1,33
+Lansdowne,12080,Lansdowne Station @ Bay 3,56
+Lansdowne,13007,Westbound Lansdowne Rd @ No. 3 Rd,79
+Lansdowne,13077,Eastbound Lansdowne Rd @ No. 3 Rd,131
+Lincoln,99931,Lincoln Station,0
+Lincoln,12182,Lincoln Station @ Bay 2,44
+Lincoln,12280,Lincoln Station @ Bay 1,44
+Lonsdale Quay,99958,Lonsdale Quay Station,0
+Lonsdale Quay,4471,Lonsdale Quay @ Bay 1,58
+Lonsdale Quay,4568,Lonsdale Quay @ Bay 8,73
+Lonsdale Quay,4242,Lonsdale Quay @ Bay 2,79
+Lonsdale Quay,4459,Lonsdale Quay @ Bay 7,94
+Lonsdale Quay,10865,Lonsdale Quay @ Bay 3,101
+Lonsdale Quay,10867,Lonsdale Quay @ Bay 6,116
+Lonsdale Quay,10866,Lonsdale Quay @ Bay 4,126
+Lonsdale Quay,989,Lonsdale Quay @ Bay 5,136
+Lougheed Town Centre,99926,Lougheed Town Centre Station,0
+Lougheed Town Centre,8687,Lougheed Station @ Bay 10,109
+Lougheed Town Centre,8656,Lougheed Station @ Bay 1,128
+Lougheed Town Centre,8676,Lougheed Station @ Bay 9,131
+Lougheed Town Centre,8685,Lougheed Station @ Bay 2,149
+Main Street-Science World,99936,Main Street-Science World Station,0
+Main Street-Science World,235,Main Street-Science World Station @ Bay 1,16
+Main Street-Science World,181,Main Street-Science World Station @ Bay 2,50
+Main Street-Science World,10480,Northbound Quebec St @ Terminal Ave,87
+Main Street-Science World,1286,Eastbound Terminal Ave @ Western St,131
+Maple Meadows,99955,Maple Meadows Station,0
+Maple Meadows,7827,Maple Meadows Station @ Bay 5,19
+Maple Meadows,7743,Maple Meadows Station @ Bay 4,35
+Maple Meadows,7658,Maple Meadows Station @ Bay 3,53
+Maple Meadows,7727,Maple Meadows Station @ Bay 2,79
+Maple Meadows,10731,Southbound West St @ Maple Meadows Station,97
+Maple Meadows,10366,Northbound West St @ Maple Meadows Station,113
+Maple Meadows,12498,Maple Meadows Station @ Bay 1,118
+Marine Drive,99908,Marine Drive Station,0
+Marine Drive,11251,Marine Drive Station @ Bay 1,66
+Marine Drive,11252,Marine Drive Station @ Bay 2,72
+Marine Drive,2148,Eastbound SW Marine Dr @ Ash St,118
+Metrotown,99941,Metrotown Station,0
+Metrotown,12405,Metrotown Station @ Bay 11,29
+Metrotown,12409,Metrotown Station @ Bay 12,51
+Metrotown,2523,Metrotown Station @ Bay 8,56
+Metrotown,12109,Metrotown Station @ Bay 15,57
+Metrotown,2414,Metrotown Station @ Bay 7,65
+Metrotown,2717,Metrotown Station @ Bay 1,68
+Metrotown,2833,Metrotown Station @ Bay 6,76
+Metrotown,1173,Metrotown Station @ Bay 2,80
+Metrotown,2671,Metrotown Station @ Bay 5,85
+Metrotown,12410,Metrotown Station @ Bay 13,95
+Metrotown,12406,Metrotown Station @ Bay 10,96
+Metrotown,2016,Metrotown Station @ Bay 3,97
+Metrotown,2761,Metrotown Station @ Bay 4,102
+Mission City,99957,Mission City Station,0
+Mission City,9956,Mission City Station @ Bay 1,28
+Moody Centre,99928,Moody Centre Station,0
+Moody Centre,12020,Moody Centre Station @ Bay 4,26
+Moody Centre,12022,Moody Centre Station @ Bay 3,32
+Moody Centre,11940,Moody Centre Station @ Bay 5,42
+Moody Centre,11941,Moody Centre Station @ Bay 6,61
+Moody Centre,10860,Moody Centre Station @ Bay 1 Unloading Only,66
+Moody Centre,11942,Moody Centre Station @ Bay 7,80
+Moody Centre,10095,Eastbound Murray St @ 2900 Block,95
+Moody Centre,11943,Moody Centre Station @ Bay 8,100
+Moody Centre,10101,Westbound Murray St @ 2900 Block,104
+Moody Centre,12332,Moody Centre Station @ Bay 9,120
+Moody Centre,3217,Westbound St. Johns St @ Williams St,146
+Moody Centre,10192,Eastbound Murray St @ Hugh St,149
+Nanaimo,99937,Nanaimo Station,0
+Nanaimo,1572,Nanaimo Station @ Bay 2,30
+Nanaimo,695,Nanaimo Station @ Bay 3,33
+Nanaimo,12556,Nanaimo Station @ Bay 1,44
+New Westminster,99945,New Westminster Station,0
+New Westminster,11712,New Westminster Station @ Bay 9,45
+New Westminster,11711,New Westminster Station @ Bay 1,55
+New Westminster,11716,New Westminster Station @ Bay 5,56
+New Westminster,11714,New Westminster Station @ Bay 2,58
+New Westminster,11719,New Westminster Station @ Bay 8,61
+New Westminster,11715,New Westminster Station @ Bay 4,64
+New Westminster,11718,New Westminster Station @ Bay 7,67
+New Westminster,11713,New Westminster Station @ Bay 3,71
+New Westminster,11765,New Westminster Station @ Unloading Only,71
+Oakridge-41st Avenue,99910,Oakridge-41st Avenue Station,0
+Oakridge-41st Avenue,160,Oakridge-41st Ave Station @ Bay 5,41
+Oakridge-41st Avenue,627,Southbound Cambie St @ W 41 Ave,94
+Oakridge-41st Avenue,11354,Oakridge-41st Ave Station  @ Bay 4,95
+Oakridge-41st Avenue,12975,Northbound Cambie St @ W 40 Ave,123
+Oakridge-41st Avenue,12586,Oakridge-41st Ave Station @ Bay 3,135
+Olympic Village,99913,Olympic Village Station,0
+Olympic Village,10360,Olympic Village Station @ Bay 2,35
+Olympic Village,11260,Olympic Village Station @ Bay 1,58
+Olympic Village,11258,Olympic Village Station @ Bay 3,89
+Patterson,99940,Patterson Station,0
+Patterson,2539,Patterson Station @ Bay 1,27
+Patterson,8443,Patterson Station @ Bay 2,91
+Pitt Meadows,99954,Pitt Meadows Station,0
+Pitt Meadows,11559,Pitt Meadows Station @ Bay 1,27
+Pitt Meadows,7650,Pitt Meadows Station @ Bay 2,109
+Pitt Meadows,7736,Pitt Meadows Station @ Bay 3,120
+Pitt Meadows,12005,Westbound Park Rd @ 193 St,134
+Port Coquitlam,99953,Port Coquitlam Station,0
+Port Coquitlam,3816,Port Coquitlam Station @ Bay 1,18
+Port Coquitlam,3478,Port Coquitlam Station @ Bay 2,36
+Port Coquitlam,3806,Port Coquitlam Station @ Bay 5,38
+Port Coquitlam,3385,Port Coquitlam Station @ Bay 6,55
+Port Coquitlam,3822,Port Coquitlam Station @ Bay 3,58
+Port Haney,99956,Port Haney Station,0
+Port Haney,7768,Port Haney Station @ Bay 2,15
+Port Haney,12580,Port Haney Station @ Bay 3,96
+Port Haney,7777,Port Haney Station @ Bay 1,113
+Production Way-University,99925,Production Way-University Station,0
+Production Way-University,10971,Production Way Station @ Bay 1,33
+Production Way-University,10972,Production Way Station @ Bay 2,43
+Production Way-University,10034,Production Station @ Bay 4,53
+Production Way-University,9952,Production Station @ Bay 3,68
+Renfrew,99918,Renfrew Station,0
+Renfrew,8907,Renfrew Station @ Bay 1,67
+Renfrew,1091,Renfrew Station @ Bay 3,117
+Renfrew,1057,Southbound Renfrew St @ Grandview Hwy,134
+Richmond-Brighouse,99904,Richmond-Brighouse Station,0
+Richmond-Brighouse,6753,Richmond-Brighouse Station @ Bay 3,18
+Richmond-Brighouse,12716,Richmond-Brighouse Station @ Bay 1,33
+Richmond-Brighouse,11707,Richmond-Brighouse Station @ Bay 5,59
+Richmond-Brighouse,12717,Richmond-Brighouse Station @ Bay 2,60
+Richmond-Brighouse,11243,Richmond-Brighouse Station @ Bay 4,63
+Richmond-Brighouse,11247,Richmond-Brighouse Station @ Bay 6,108
+Royal Oak,99942,Royal Oak Station,0
+Royal Oak,10202,Westbound Beresford St @ Royal Oak Ave,32
+Rupert,99919,Rupert Station,0
+Rupert,8860,Rupert Station @ Bay 1,54
+Rupert,11095,Rupert Station @ Bay 2,82
+Rupert,906,Eastbound E Broadway @ Rupert St,113
+Sapperton,99947,Sapperton Station,0
+Scott Road,99949,Scott Road Station,0
+Scott Road,5252,Scott Road Station @ Bay 4,29
+Scott Road,10914,Scott Road Station @ Bay 3,48
+Scott Road,5148,Scott Road Station @ Bay 7,60
+Scott Road,6458,Scott Rd Station @ Bay 2,68
+Scott Road,7639,Scott Road Station @ Bay 8,84
+Scott Road,5890,Scott Road Station @ Bay 9,103
+Scott Road,10948,Scott Road Station @ Bay 1,108
+Sea Island Centre,99902,Sea Island Centre Station,0
+Sperling-Burnaby Lake,99923,Sperling-Burnaby Lake Station,0
+Sperling-Burnaby Lake,8679,Sperling Station @ Bay 2,33
+Sperling-Burnaby Lake,8680,Sperling Station @ Bay 3,49
+Sperling-Burnaby Lake,8659,Sperling Station @ Bay 4,66
+Sperling-Burnaby Lake,10021,Westbound Lougheed Hwy @ Sperling Ave,79
+Stadium-Chinatown,99935,Stadium-Chinatown Station,0
+Stadium-Chinatown,11495,Westbound Expo Blvd @ Abbott St,97
+Surrey Central,99951,Surrey Central Station,0
+Surrey Central,10880,Surrey Central Station @ Bay 12,17
+Surrey Central,6467,Surrey Central Station @ Bay 11,19
+Surrey Central,10881,Surrey Central Station @ Bay 13,26
+Surrey Central,11882,Surrey Central Station @ Bay 14,52
+Surrey Central,5494,Surrey Central Station @ Bay 10,62
+Surrey Central,5122,Surrey Central Station @ Bay 9,79
+Surrey Central,6456,Surrey Central Station @ Bay 1 Unloading Only,83
+Surrey Central,5045,Surrey Central Station @ Bay 8,93
+Surrey Central,5262,Surrey Central Station @ Bay 2,94
+Surrey Central,5891,Surrey Central Station @ Bay 3,106
+Surrey Central,5793,Surrey Central Station @ Bay 7,112
+Surrey Central,5769,Surrey Central Station @ Bay 6,129
+Surrey Central,11764,Surrey Central Station @ Bay 5A,134
+Surrey Central,5667,Surrey Central Station @ Bay 4,134
+Templeton,99903,Templeton Station,0
+VCC-Clark,99916,VCC-Clark Station,0
+VCC-Clark,10926,VCC-Clark Station @ Bay 1,50
+VCC-Clark,10196,VCC-Clark Station @ Unloading Only,56
+Vancouver City Centre,99915,Vancouver City Centre Station,0
+Vancouver City Centre,11523,Northbound Granville St @ W Georgia St,12
+Vancouver City Centre,985,Eastbound W Georgia St @ Granville St,33
+Vancouver City Centre,11524,Southbound Granville St @ W Georgia St,34
+Vancouver City Centre,4495,Westbound W Georgia St @ Granville St,42
+Vancouver City Centre,11706,Westbound W Georgia St @ Granville St,56
+Vancouver City Centre,9129,Westbound W Georgia St @ Seymour St,69
+Vancouver City Centre,4882,Southbound Howe St @ W Georgia St,113
+Vancouver City Centre,11522,Southbound Granville St @ Robson St,114
+Vancouver City Centre,1016,Northbound Seymour St @ W Georgia St,115
+Waterfront,12034,Waterfront Station,0
+Waterfront,40,Waterfront Station @ Bay 2,24
+Waterfront,9069,Waterfront Station @ Bay 1,47
+Waterfront,35,Waterfront Station @ Bay 3,109
+Waterfront,10553,Northbound Seymour St @ W Hastings St,112
+Waterfront,11527,Northbound Granville St @ W Hastings St,115
+Waterfront,11441,Westbound W Hastings St @ Granville St,140
+Waterfront,645,Southbound Richards St @ W Cordova St,145
+Waterfront,859,Westbound W Hastings St @ Richards St,146
+YVR-Airport,99901,YVR-Airport Station,0
+Yaletown-Roundhouse,99914,Yaletown-Roundhouse Station,0
+Yaletown-Roundhouse,11311,Yaletown-Roundhouse Station @ Bay 2,28
+Yaletown-Roundhouse,11310,Yaletown-Roundhouse Station @ Bay 1,52
+Yaletown-Roundhouse,11337,Yaletown-Roundhouse Station @ Bay 3,54
+Yaletown-Roundhouse,10468,Yaletown-Roundhouse Station @ Bay 4,108

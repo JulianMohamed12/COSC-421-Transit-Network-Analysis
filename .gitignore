@@ -1,1 +1,4 @@
-output/
+output/*.rds
+.Rhistory
+.RData
+.DS_Store

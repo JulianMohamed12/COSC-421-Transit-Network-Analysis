@@ -1,0 +1,16 @@
+hub,stops_in_hub,routes_served,hub_betweenness,hub_rank,station_only_rank
+Lougheed Town Centre,5,7,0.2364,1,1
+Columbia,5,5,0.2311,2,2
+Vancouver City Centre,10,27,0.2142,3,13
+Commercial-Broadway,9,7,0.1976,4,3
+Scott Road,8,9,0.1888,5,5
+Moody Centre,13,9,0.1829,6,4
+Oakridge-41st Avenue,6,5,0.1815,7,9
+Bridgeport,12,15,0.1739,8,11
+Marine Drive,4,10,0.1714,9,8
+Langara-49th Avenue,5,4,0.1685,10,7
+King Edward,5,5,0.1683,11,12
+Main Street-Science World,5,8,0.1627,12,10
+Brentwood Town Centre,5,8,0.1615,13,31
+22nd Street,8,10,0.161,14,15
+Granville,5,18,0.1602,15,18

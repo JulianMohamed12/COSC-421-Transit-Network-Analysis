@@ -1,0 +1,16 @@
+stop_name,node_mode,routes_served,closeness,closeness_pct,hidden_score
+Eastbound Logan Ave @ 203A St,Bus,13,0.0178,43,9.61
+Northbound 203 St @ Fraser Hwy,Bus,12,0.0174,38,8.89
+Westbound W Georgia St @ Denman St,Bus,11,0.0154,18,8.57
+UBC Exchange @ Unloading Only,Bus,9,0.0151,16,6.99
+Westbound W Georgia St @ Cardero St,Bus,9,0.0153,17,6.95
+Westbound W Georgia St @ Broughton St,Bus,8,0.0152,17,6.14
+Westbound Marine Dr @ 14 St,Bus,8,0.0176,40,5.52
+Haney Place @ Bay 10,Bus,8,0.0179,44,5.45
+Haney Place @ Bay 4,Bus,8,0.0179,44,5.44
+South Delta Exchange @ Bay 2,Bus,7,0.0152,16,5.32
+Westbound Marine Dr @ Main St,Bus,7,0.0162,26,5.07
+Westbound Marine Dr @ 11 St,Bus,7,0.0166,29,4.97
+Northbound 152 St @ 18 Ave,Bus,7,0.0166,30,4.95
+Northbound 152 St @ 20 Ave,Bus,7,0.0168,32,4.91
+South Delta Exchange @ Bay 1,Bus,7,0.0171,35,4.83

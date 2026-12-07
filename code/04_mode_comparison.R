@@ -75,8 +75,8 @@ p_sub <- ggplot(subst[is.finite(substitution_ratio)], aes(substitution_ratio, fi
   geom_histogram(bins = 30, colour = "white") +
   geom_vline(xintercept = 1, linetype = "dashed") +
   scale_x_log10() +
-  theme_minimal() +
+  theme_minimal(base_size = 12) + theme(legend.position = "bottom") +
   labs(title = "RQ4: How much slower is the best bus/walk alternative to each rapid transit link?",
        subtitle = "Ratio = fastest bus + walk time / scheduled rail or ferry time (log scale; 1 = same speed)",
        x = "Substitution ratio", y = "Number of rapid transit links", fill = NULL)
-save_plot(p_sub, "rq4_substitution_ratio", 9, 5)
+save_plot(p_sub, "rq4_substitution_ratio", 8.5, 4.8)

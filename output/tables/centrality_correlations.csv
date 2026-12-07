@@ -1,0 +1,6 @@
+metric,degree,ride_degree,routes_served,betweenness,closeness
+degree,1,0.583,0.389,0.187,0.369
+ride_degree,0.583,1,0.561,0.322,0.148
+routes_served,0.389,0.561,1,0.235,0.147
+betweenness,0.187,0.322,0.235,1,-0.067
+closeness,0.369,0.148,0.147,-0.067,1
