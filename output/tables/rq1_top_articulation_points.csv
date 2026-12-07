@@ -1,0 +1,26 @@
+stop_name,node_mode,routes_served,betweenness
+Westbound W Georgia St @ Denman St,Bus,11,0.0470988156600685
+Park Royal @ Bay 1,Bus,2,0.0220617082643243
+Eastbound W Georgia St @ Gilford St,Bus,9,0.0128317507963407
+Southbound 128 St @ 25 Ave,Bus,4,0.00821115923504305
+Southbound 152 St @ Fraser Hwy,Bus,3,0.00816528221375782
+Northbound 128 St @ 24 Ave,Bus,4,0.00747252183997155
+Eastbound Canada Way @ Ledger Ave,Bus,2,0.00312042497845635
+Eastbound E Broadway @ Kingsway,Bus,4,0.00291453232401217
+Westbound W 41 Ave @ Holland St,Bus,2,0.00212606690436757
+Northbound Cessna Dr @ 3800 Block,Bus,1,0.00210615171211922
+Westbound North Fraser Way @ Tillicum St,Bus,1,0.00183841784742934
+Eastbound SW Marine Dr @ Hudson St,Bus,1,0.00143508181246403
+Westbound 8th Ave @ 8th St,Bus,1,0.00138098910697715
+Eastbound 24 Ave @ 128 St,Bus,1,0.000460024923355875
+Eastbound 24 Ave @ 130 St,Bus,1,0.000345058736469149
+Westbound 24 Ave @ 130 St,Bus,1,0.000230092549582422
+Eastbound 24 Ave @ 132 St,Bus,1,0.00023006585361426
+Westbound 24 Ave @ 132 St,Bus,1,0.000115059622775292
+Eastbound 24 Ave @ 134 St,Bus,1,0.000115046274791211
+Northbound Hwy 17 @ Tsawwassen Dr,Bus,1,0.000115046274791211
+Southbound Lost Lagoon Rd @ Stanley Park Causeway,Bus,1,0.000115046274791211
+Southbound Crown St @ SW Marine Dr,Bus,1,0.000115006230838969
+Southbound Hwy 17 @ Tsawwassen Dr,Bus,1,0.000115006230838969
+Westbound Stanley Park Dr @ Pipeline Rd,Bus,1,0.000115006230838969
+Bowen Island Trunk Rd @ Snug Cove,Bus,2,5.25910572778015e-06

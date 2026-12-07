@@ -1,0 +1,61 @@
+hub,stops_closed,station_only_loss_pct,whole_hub_loss_pct,stops_cut_off
+Commercial-Broadway,9,2.63,3.87,0
+Moody Centre,13,2.35,2.94,1
+Scott Road,8,1.75,2.84,0
+Columbia,5,2.43,2.82,0
+Bridgeport,12,1.74,2.72,0
+22nd Street,8,1.78,2.72,0
+Langara-49th Avenue,5,1.73,2.69,0
+Lougheed Town Centre,5,1.97,2.59,0
+Burquitlam,7,1.31,2.47,0
+Broadway-City Hall,5,1.08,2.28,0
+Coquitlam Central,7,2.12,2.27,0
+Joyce-Collingwood,7,1.25,2.18,0
+Metrotown,14,1.51,2.09,0
+Olympic Village,4,1.11,2.03,0
+Oakridge-41st Avenue,6,1.25,2.02,0
+Marine Drive,4,1.77,1.94,0
+Maple Meadows,8,0.62,1.91,0
+King Edward,5,1.35,1.9,0
+Main Street-Science World,5,1.75,1.89,0
+29th Avenue,5,1.2,1.84,0
+Holdom,5,0.63,1.83,0
+New Westminster,10,1.39,1.81,5
+Gilmore,5,0.72,1.7,0
+Surrey Central,15,0.65,1.69,0
+Edmonds,7,1.47,1.67,0
+Production Way-University,5,0.84,1.64,0
+Brentwood Town Centre,5,0.53,1.62,0
+Royal Oak,2,1.49,1.52,0
+Lansdowne,5,0.2,1.5,0
+Stadium-Chinatown,2,1.46,1.5,0
+Sperling-Burnaby Lake,5,0.61,1.43,0
+Braid,7,1.11,1.43,0
+Yaletown-Roundhouse,5,1.12,1.42,0
+Sapperton,1,1.41,1.41,0
+Waterfront,9,0.81,1.4,0
+Gateway,5,1.11,1.29,0
+Patterson,3,1.21,1.27,1
+Granville,5,0.63,1.26,0
+Rupert,4,0.87,1.2,0
+Capstan,5,0.56,1.19,0
+Nanaimo,4,1.02,1.13,0
+Vancouver City Centre,10,0.8,1.12,0
+Renfrew,4,1,1.1,0
+Lake City Way,2,0.67,1.09,0
+King George,5,0.26,1.07,0
+Pitt Meadows,5,0.59,0.92,0
+Richmond-Brighouse,7,0.07,0.9,3
+Port Coquitlam,6,0.66,0.78,0
+Aberdeen,3,0.46,0.76,0
+Port Haney,4,0.36,0.48,0
+Lonsdale Quay,9,0.33,0.47,0
+Lafarge Lake-Douglas,3,0.02,0.42,0
+Burrard,7,0.2,0.36,0
+Inlet Centre,4,0.17,0.26,0
+Lincoln,3,0.09,0.21,0
+VCC-Clark,3,0.1,0.16,0
+Sea Island Centre,1,0.03,0.03,0
+Templeton,1,0.03,0.03,0
+Mission City,2,0.01,0.02,0
+YVR-Airport,1,0.01,0.01,0

@@ -1,0 +1,125 @@
+mode,routes,from_name,to_name,rail_min,bus_min,substitution_ratio
+SkyTrain,Canada Line,Sea Island Centre Station,Templeton Station,2,Inf,Inf
+SkyTrain,Canada Line,Templeton Station,Bridgeport Station,3,Inf,Inf
+SkyTrain,Canada Line,Bridgeport Station,Templeton Station,3,Inf,Inf
+SkyTrain,Canada Line,Templeton Station,Sea Island Centre Station,2,Inf,Inf
+SkyTrain,Expo Line,29th Avenue Station,Nanaimo Station,1,16.7,16.7
+SkyTrain,Canada Line,Langara-49th Avenue Station,Oakridge-41st Avenue Station,1,10.9,10.9
+SkyTrain,Expo Line,22nd Street Station,Edmonds Station,2,21.6,10.8
+SkyTrain,Canada Line,Olympic Village Station,Yaletown-Roundhouse Station,2,20.9,10.4
+SkyTrain,Canada Line,Marine Drive Station,Bridgeport Station,3,31.2,10.4
+SkyTrain,Millennium Line,Commercial-Broadway Station,VCC-Clark Station,1,10.4,10.4
+SkyTrain,Millennium Line,Coquitlam Central Station,Inlet Centre Station,2,20.8,10.4
+SkyTrain,Expo Line,Metrotown Station,Royal Oak Station,2,19.8,9.9
+SkyTrain,Millennium Line,Renfrew Station,Rupert Station,1,9.5,9.5
+SkyTrain,Millennium Line,Rupert Station,Renfrew Station,1,9.2,9.2
+SkyTrain,Expo Line,Royal Oak Station,Metrotown Station,2,18.4,9.2
+SkyTrain,Millennium Line,Gilmore Station,Brentwood Town Centre Station,1,9.1,9.1
+SkyTrain,Expo Line,Joyce-Collingwood Station,29th Avenue Station,2,17.9,8.9
+SkyTrain,Canada Line,Bridgeport Station,Marine Drive Station,3,26.1,8.7
+SkyTrain,Expo Line,Nanaimo Station,29th Avenue Station,2,17.3,8.6
+SkyTrain,Expo Line,Commercial-Broadway Station,Nanaimo Station,2,16.9,8.4
+SkyTrain,Canada Line,Aberdeen Station,Capstan Station,1,8.2,8.2
+SkyTrain,Expo Line,29th Avenue Station,Joyce-Collingwood Station,2,16.5,8.2
+SkyTrain,Expo Line,Surrey Central Station,King George Station,1,8,8
+SkyTrain,Expo Line,Edmonds Station,22nd Street Station,3,23.2,7.7
+SkyTrain,Expo Line,Granville Station,Stadium-Chinatown Station,1,7.6,7.6
+SkyTrain,Expo Line,Commercial-Broadway Station,Main Street-Science World Station,3,22.5,7.5
+SkyTrain,Expo Line,Joyce-Collingwood Station,Patterson Station,2,14.9,7.4
+SkyTrain,Expo Line,Patterson Station,Joyce-Collingwood Station,2,14.8,7.4
+SkyTrain,Expo Line,Lougheed Town Centre Station,Braid Station,3,22.1,7.4
+SkyTrain,Expo Line,22nd Street Station,New Westminster Station,3,22,7.3
+SkyTrain,Canada Line,Yaletown-Roundhouse Station,Olympic Village Station,2,14.1,7.1
+SkyTrain,Expo Line,Royal Oak Station,Edmonds Station,3,21.2,7.1
+SkyTrain,Millennium Line,Holdom Station,Sperling-Burnaby Lake Station,2,14,7
+SkyTrain,Expo Line,New Westminster Station,22nd Street Station,3,21.1,7
+SkyTrain,Expo Line,Edmonds Station,Royal Oak Station,3,20.8,6.9
+SkyTrain,Expo Line,Stadium-Chinatown Station,Granville Station,1,6.8,6.8
+SkyTrain,Canada Line,Vancouver City Centre Station,Yaletown-Roundhouse Station,2,13.4,6.7
+SkyTrain,Expo Line,Burrard Station,Waterfront Station,1,6.6,6.6
+SkyTrain,Millennium Line,Inlet Centre Station,Coquitlam Central Station,3,19.4,6.5
+SkyTrain,Expo Line,Main Street-Science World Station,Commercial-Broadway Station,3,19.3,6.4
+SkyTrain,Expo Line,Nanaimo Station,Commercial-Broadway Station,3,19.1,6.4
+SkyTrain,Expo Line,Sapperton Station,Columbia Station,3,19.2,6.4
+SkyTrain,Millennium Line,VCC-Clark Station,Commercial-Broadway Station,2,12.4,6.2
+SkyTrain,Millennium Line,Commercial-Broadway Station,Renfrew Station,2,12.3,6.2
+SkyTrain,Expo Line,Columbia Station,Sapperton Station,3,18.5,6.2
+SkyTrain,Expo Line,Sapperton Station,Braid Station,2,12.5,6.2
+SkyTrain,Canada Line,Marine Drive Station,Langara-49th Avenue Station,2,11.5,5.7
+SkyTrain,Expo Line;Millennium Line,Lougheed Town Centre Station,Production Way-University Station,2,11.4,5.7
+SkyTrain,Expo Line,Metrotown Station,Patterson Station,2,11.3,5.7
+SkyTrain,Expo Line,Braid Station,Sapperton Station,2,11.4,5.7
+SkyTrain,Expo Line,Scott Road Station,Columbia Station,3,16.6,5.5
+SkyTrain,Canada Line,Broadway-City Hall Station,Olympic Village Station,1,5.4,5.4
+SkyTrain,Canada Line,Olympic Village Station,Broadway-City Hall Station,1,5.4,5.4
+SkyTrain,Canada Line,Vancouver City Centre Station,Waterfront Station,1,5.1,5.1
+SkyTrain,Millennium Line,Sperling-Burnaby Lake Station,Lake City Way Station,3,15.4,5.1
+SkyTrain,Canada Line,King Edward Station,Broadway-City Hall Station,2,9.9,5
+SkyTrain,Expo Line,Burrard Station,Granville Station,1,5,5
+SkyTrain,Expo Line,Scott Road Station,Gateway Station,3,14.7,4.9
+SkyTrain,Expo Line,New Westminster Station,Columbia Station,1,4.8,4.8
+SkyTrain,Canada Line,Broadway-City Hall Station,King Edward Station,2,9.5,4.7
+SkyTrain,Canada Line,Oakridge-41st Avenue Station,Langara-49th Avenue Station,2,9.3,4.7
+SkyTrain,Expo Line,Stadium-Chinatown Station,Main Street-Science World Station,2,9.3,4.7
+SkyTrain,Millennium Line,Holdom Station,Brentwood Town Centre Station,2,9.3,4.6
+SkyTrain,Millennium Line,Renfrew Station,Commercial-Broadway Station,3,13.7,4.6
+SkyTrain,Canada Line,King Edward Station,Oakridge-41st Avenue Station,3,13.4,4.5
+SkyTrain,Canada Line,Langara-49th Avenue Station,Marine Drive Station,3,13.2,4.4
+SkyTrain,Millennium Line,Lake City Way Station,Production Way-University Station,2,8.8,4.4
+SkyTrain,Expo Line,Patterson Station,Metrotown Station,2,8.6,4.3
+SkyTrain,Expo Line,Granville Station,Burrard Station,1,4.3,4.3
+SkyTrain,Canada Line,Bridgeport Station,Capstan Station,2,8.4,4.2
+SkyTrain,Millennium Line,Rupert Station,Gilmore Station,3,12.6,4.2
+SkyTrain,Millennium Line,Brentwood Town Centre Station,Holdom Station,2,8.2,4.1
+SkyTrain,Expo Line;Millennium Line,Production Way-University Station,Lougheed Town Centre Station,3,12.4,4.1
+SkyTrain,Expo Line,Surrey Central Station,Gateway Station,2,8.2,4.1
+SkyTrain,Expo Line,Gateway Station,Scott Road Station,3,12.4,4.1
+SkyTrain,Canada Line,Sea Island Centre Station,YVR-Airport Station,2,8,4
+West Coast Express,WCE,Coquitlam Central Station,Moody Centre Station,5,20,4
+SkyTrain,Millennium Line,Lougheed Town Centre Station,Burquitlam Station,3,11.9,4
+SkyTrain,Millennium Line,Moody Centre Station,Inlet Centre Station,2,7.9,4
+SkyTrain,Expo Line,Gateway Station,Surrey Central Station,2,7.9,4
+SkyTrain,Canada Line,Oakridge-41st Avenue Station,King Edward Station,4,15.7,3.9
+West Coast Express,WCE,Moody Centre Station,Coquitlam Central Station,5,18.9,3.8
+SkyTrain,Millennium Line,Lafarge Lake-Douglas Station,Lincoln Station,1,3.8,3.8
+SkyTrain,Expo Line,Columbia Station,Scott Road Station,3,11.5,3.8
+SkyTrain,Canada Line,YVR-Airport Station,Sea Island Centre Station,2,7.4,3.7
+SkyTrain,Canada Line,Waterfront Station,Vancouver City Centre Station,2,7.5,3.7
+SkyTrain,Millennium Line,Sperling-Burnaby Lake Station,Holdom Station,2,7.3,3.7
+SkyTrain,Millennium Line,Inlet Centre Station,Moody Centre Station,2,7.4,3.7
+SkyTrain,Millennium Line,Burquitlam Station,Lougheed Town Centre Station,3,11.1,3.7
+West Coast Express,WCE,Maple Meadows Station,Port Haney Station,6,21.3,3.6
+SkyTrain,Millennium Line,Burquitlam Station,Moody Centre Station,4,14.4,3.6
+SkyTrain,Millennium Line,Brentwood Town Centre Station,Gilmore Station,2,7.1,3.6
+SkyTrain,Canada Line,Capstan Station,Aberdeen Station,2,7,3.5
+SkyTrain,Expo Line,Main Street-Science World Station,Stadium-Chinatown Station,2,7,3.5
+West Coast Express,WCE,Port Haney Station,Maple Meadows Station,6,20.6,3.4
+SkyTrain,Millennium Line,Gilmore Station,Rupert Station,2,6.7,3.4
+SeaBus,SeaBus,Waterfront Station,Lonsdale Quay Station,12,39.2,3.3
+SeaBus,SeaBus,Lonsdale Quay Station,Waterfront Station,12,39.3,3.3
+SkyTrain,Expo Line,Waterfront Station,Burrard Station,2,6.5,3.3
+SkyTrain,Expo Line,Braid Station,Lougheed Town Centre Station,7,21.4,3.1
+SkyTrain,Millennium Line,Moody Centre Station,Burquitlam Station,5,14.9,3
+West Coast Express,WCE,Port Coquitlam Station,Pitt Meadows Station,10,28.6,2.9
+West Coast Express,WCE,Pitt Meadows Station,Port Coquitlam Station,10,28.8,2.9
+SkyTrain,Millennium Line,Lincoln Station,Lafarge Lake-Douglas Station,1,2.9,2.9
+SkyTrain,Canada Line,Capstan Station,Bridgeport Station,2,5.4,2.7
+SkyTrain,Canada Line,Lansdowne Station,Richmond-Brighouse Station,2,5.4,2.7
+West Coast Express,WCE,Coquitlam Central Station,Port Coquitlam Station,5,13.2,2.7
+West Coast Express,WCE,Maple Meadows Station,Pitt Meadows Station,4,10.4,2.6
+West Coast Express,WCE,Port Coquitlam Station,Coquitlam Central Station,6,15.4,2.6
+West Coast Express,WCE,Pitt Meadows Station,Maple Meadows Station,4,9.9,2.5
+SkyTrain,Canada Line,Yaletown-Roundhouse Station,Vancouver City Centre Station,3,7.2,2.4
+West Coast Express,WCE,Waterfront Station,Moody Centre Station,24,58,2.4
+SkyTrain,Canada Line,Aberdeen Station,Lansdowne Station,2,4.7,2.3
+West Coast Express,WCE,Moody Centre Station,Waterfront Station,25,58.5,2.3
+SkyTrain,Millennium Line,Coquitlam Central Station,Lincoln Station,2,4.7,2.3
+SkyTrain,Canada Line,Richmond-Brighouse Station,Lansdowne Station,2,4,2
+West Coast Express,WCE,Mission City Station,Port Haney Station,19,35.7,1.9
+SkyTrain,Millennium Line,Production Way-University Station,Lake City Way Station,2,3.6,1.8
+SkyTrain,Millennium Line,Lincoln Station,Coquitlam Central Station,2,3.6,1.8
+SkyTrain,Expo Line,Columbia Station,New Westminster Station,2,3.6,1.8
+SkyTrain,Canada Line,Lansdowne Station,Aberdeen Station,2,3.4,1.7
+SkyTrain,Expo Line,King George Station,Surrey Central Station,2,3.5,1.7
+West Coast Express,WCE,Port Haney Station,Mission City Station,21,34.4,1.6
+SkyTrain,Millennium Line,Lake City Way Station,Sperling-Burnaby Lake Station,3,4.5,1.5

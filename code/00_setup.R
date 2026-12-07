@@ -46,6 +46,15 @@ DEFAULT_TRANSFER_MIN  <- 2      # walking time used when transfers.txt has no mi
 WALK_RADIUS_M         <- 400    # extra walking links between rapid transit stations and nearby stops
 WALK_SPEED_M_PER_MIN  <- 80     # about 4.8 km/h
 N_EFFICIENCY_SOURCES  <- 300    # sampled source stops for the efficiency estimate
+FALLBACK_WALK_M       <- 150    # stop-to-stop walking links, only for feeds without transfers.txt (BC Transit)
+WAIT_WINDOW           <- c(6, 22)  # hours used to measure average headway for the waiting-time variant
+WAIT_CAP_MIN          <- 30     # cap on the added expected waiting time (minutes)
+HUB_RADIUS_M          <- 150    # bus bays within this distance of a rapid transit station join its hub
+
+# Comparison network: BC Transit Victoria Regional Transit System
+# (downloaded from BC Transit's open GTFS service, operator 48; shapes.txt removed to save space)
+VIC_ZIP_PATH     <- file.path(ROOT, "code", "bctransit_victoria.zip")
+VIC_SERVICE_DATE <- as.Date("2026-12-09")   # a Wednesday inside the Victoria feed (Dec 3 2026 - Jan 3 2027)
 set.seed(421)
 
 # Helpers
@@ -101,6 +110,15 @@ save_plot <- function(p, name, width = 8, height = 6) {
   invisible(p)
 }
 
+# Spearman correlation and top-k overlap between two named score vectors
+rank_agreement <- function(a, b, k = 15) {
+  common <- intersect(names(a), names(b))
+  top_a <- names(sort(a, decreasing = TRUE))[1:k]
+  top_b <- names(sort(b, decreasing = TRUE))[1:k]
+  c(spearman = suppressWarnings(cor(a[common], b[common], method = "spearman")),
+    top_overlap = length(intersect(top_a, top_b)) / k)
+}
+
 load_graph <- function() {
   if (!file.exists(GRAPH_RDS)) {
     message("Graph not built yet - running 01_build_network.R")
@@ -108,3 +126,5 @@ load_graph <- function() {
   }
   readRDS(GRAPH_RDS)
 }
+
+source(file.path(ROOT, "code", "gtfs_network.R"))

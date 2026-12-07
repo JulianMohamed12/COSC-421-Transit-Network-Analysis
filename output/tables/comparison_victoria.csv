@@ -1,0 +1,4 @@
+network,stops,edges,routes,avg_degree,density,clustering,avg_path_hops,avg_travel_min,largest_scc_pct,betweenness_gini,top1pct_share_of_betweenness,top_stop,max_betweenness
+Metro Vancouver (TransLink),8655,26518,236,6.13,0.000354,0.37,26.2,55.4,99.7,0.686,24.6,Lougheed Town Centre Station,0.241
+Victoria (BC Transit),2345,5976,68,5.1,0.00109,0.253,26.4,36.4,100,0.61,11.8,McKenzie Ave at Hwy 17 East Side,0.188
+"Metro Vancouver, buses only",8654,26394,231,6.1,0.000352,0.375,36.4,66.3,99.7,0.682,14.1,Lougheed Station @ Bay 10,0.232

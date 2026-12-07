@@ -1,0 +1,16 @@
+stop_name,stops_in_hub,routes_served,betweenness,closeness
+Vancouver City Centre (hub),10,27,0.2142,0.0347
+Surrey Central (hub),15,21,0.1308,0.0287
+Granville (hub),5,18,0.1602,0.0342
+Waterfront (hub),9,16,0.1242,0.032
+Coquitlam Central Station @ Bay 10,1,16,0.0158,0.0265
+Bridgeport (hub),12,15,0.1739,0.0279
+Richmond-Brighouse (hub),7,14,0.057,0.0275
+Metrotown (hub),14,13,0.137,0.033
+Eastbound Logan Ave @ 203A St,1,13,0.0302,0.0183
+Coquitlam Central (hub),7,12,0.1536,0.029
+Newton Exchange @ Layover,1,12,0.0143,0.0227
+Northbound 203 St @ Fraser Hwy,1,12,0.0266,0.0179
+Eastbound W Pender St @ Seymour St,1,12,0.0011,0.0306
+Westbound W Pender St @ Seymour St,1,12,0.0039,0.0321
+King George (hub),5,11,0.0977,0.0269

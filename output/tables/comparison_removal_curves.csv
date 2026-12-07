@@ -1,0 +1,43 @@
+network,pct_removed,stops_removed,strategy,efficiency
+Metro Vancouver (TransLink),0,0,Targeted,1
+Metro Vancouver (TransLink),0.1,9,Targeted,0.904518474499182
+Metro Vancouver (TransLink),0.25,22,Targeted,0.879468546102258
+Metro Vancouver (TransLink),0.5,43,Targeted,0.863856537031463
+Metro Vancouver (TransLink),1,87,Targeted,0.749155038916728
+Metro Vancouver (TransLink),2,173,Targeted,0.676064643552594
+Metro Vancouver (TransLink),3,260,Targeted,0.641703149250654
+Victoria (BC Transit),0,0,Targeted,1
+Victoria (BC Transit),0.1,2,Targeted,0.989116287844741
+Victoria (BC Transit),0.25,6,Targeted,0.858371004213064
+Victoria (BC Transit),0.5,12,Targeted,0.755675960192436
+Victoria (BC Transit),1,23,Targeted,0.736997291105635
+Victoria (BC Transit),2,47,Targeted,0.677485344548087
+Victoria (BC Transit),3,70,Targeted,0.649332246583248
+"Metro Vancouver, buses only",0,0,Targeted,1
+"Metro Vancouver, buses only",0.1,9,Targeted,0.97676425133829
+"Metro Vancouver, buses only",0.25,22,Targeted,0.951613305735399
+"Metro Vancouver, buses only",0.5,43,Targeted,0.908865855066306
+"Metro Vancouver, buses only",1,87,Targeted,0.830028353633826
+"Metro Vancouver, buses only",2,173,Targeted,0.652759386028585
+"Metro Vancouver, buses only",3,260,Targeted,0.576726676421015
+Metro Vancouver (TransLink),0,0,Random,1
+Metro Vancouver (TransLink),0.1,9,Random,0.993401568669425
+Metro Vancouver (TransLink),0.25,22,Random,0.987527983950965
+Metro Vancouver (TransLink),0.5,43,Random,0.972736056220702
+Metro Vancouver (TransLink),1,87,Random,0.948934745297434
+Metro Vancouver (TransLink),2,173,Random,0.906121191036807
+Metro Vancouver (TransLink),3,260,Random,0.848365252289632
+Victoria (BC Transit),0,0,Random,1
+Victoria (BC Transit),0.1,2,Random,0.996656197464341
+Victoria (BC Transit),0.25,6,Random,0.985728187955386
+Victoria (BC Transit),0.5,12,Random,0.970133247496933
+Victoria (BC Transit),1,23,Random,0.948116683633627
+Victoria (BC Transit),2,47,Random,0.880003982975927
+Victoria (BC Transit),3,70,Random,0.827481385785183
+"Metro Vancouver, buses only",0,0,Random,1
+"Metro Vancouver, buses only",0.1,9,Random,0.992958562962633
+"Metro Vancouver, buses only",0.25,22,Random,0.986728553577294
+"Metro Vancouver, buses only",0.5,43,Random,0.973307033347165
+"Metro Vancouver, buses only",1,87,Random,0.954227885715684
+"Metro Vancouver, buses only",2,173,Random,0.895547926961444
+"Metro Vancouver, buses only",3,260,Random,0.834882043472673

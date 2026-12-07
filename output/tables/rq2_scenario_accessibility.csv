@@ -1,0 +1,5 @@
+scenario,mean_loss_pct,stops_loss_10,stops_loss_25,stops_cut_off
+Commercial-Broadway hub closed,3.1,349,38,16
+Columbia station closed,2.38,255,5,0
+Expo Line shut down,5.92,1304,111,0
+Canada Line shut down,2.54,405,11,1

@@ -1,0 +1,16 @@
+stop_name,node_mode,routes_served,degree,betweenness,articulation
+Lougheed Town Centre Station,Rapid transit,2,42,0.2413,FALSE
+Columbia Station,Rapid transit,1,34,0.2291,FALSE
+Commercial-Broadway Station,Rapid transit,2,38,0.2034,FALSE
+Moody Centre Station,Rapid transit,2,46,0.1987,FALSE
+Scott Road Station,Rapid transit,1,20,0.1818,FALSE
+Coquitlam Central Station,Rapid transit,2,40,0.1718,FALSE
+Langara-49th Avenue Station,Rapid transit,1,20,0.1649,FALSE
+Marine Drive Station,Rapid transit,1,14,0.1631,FALSE
+Oakridge-41st Avenue Station,Rapid transit,1,20,0.1613,FALSE
+Main Street-Science World Station,Rapid transit,1,26,0.1612,FALSE
+Bridgeport Station,Rapid transit,1,32,0.1606,FALSE
+King Edward Station,Rapid transit,1,22,0.1594,FALSE
+Vancouver City Centre Station,Rapid transit,1,92,0.1569,FALSE
+Stadium-Chinatown Station,Rapid transit,1,48,0.1561,FALSE
+22nd Street Station,Rapid transit,1,34,0.1542,FALSE
