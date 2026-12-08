@@ -1,0 +1,26 @@
+stop_name,node_mode,efficiency_loss_pct,stops_cut_off
+Commercial-Broadway Station,Rapid transit,2.63,0
+Columbia Station,Rapid transit,2.43,0
+Moody Centre Station,Rapid transit,2.35,0
+Coquitlam Central Station,Rapid transit,2.12,0
+Lougheed Town Centre Station,Rapid transit,1.97,0
+22nd Street Station,Rapid transit,1.78,0
+Marine Drive Station,Rapid transit,1.77,0
+Scott Road Station,Rapid transit,1.75,0
+Main Street-Science World Station,Rapid transit,1.75,0
+Bridgeport Station,Rapid transit,1.74,0
+Langara-49th Avenue Station,Rapid transit,1.73,0
+Stadium-Chinatown Station,Rapid transit,1.46,0
+New Westminster Station,Rapid transit,1.39,0
+King Edward Station,Rapid transit,1.35,0
+Oakridge-41st Avenue Station,Rapid transit,1.25,0
+Yaletown-Roundhouse Station,Rapid transit,1.12,0
+Olympic Village Station,Rapid transit,1.11,0
+Braid Station,Rapid transit,1.11,0
+Gateway Station,Rapid transit,1.11,0
+Broadway-City Hall Station,Rapid transit,1.08,0
+Production Way-University Station,Rapid transit,0.84,0
+Waterfront Station,Rapid transit,0.81,0
+Vancouver City Centre Station,Rapid transit,0.8,0
+Lake City Way Station,Rapid transit,0.67,0
+Granville Station,Rapid transit,0.63,0

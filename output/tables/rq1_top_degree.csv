@@ -1,0 +1,16 @@
+stop_name,node_mode,degree,ride_degree,routes_served,betweenness
+Granville Station,Rapid transit,108,4,1,0.1507
+Vancouver City Centre Station,Rapid transit,92,4,1,0.1569
+Burrard Station,Rapid transit,74,4,1,0.119
+Waterfront Station,Rapid transit,58,8,4,0.1355
+Metrotown Station,Rapid transit,50,4,1,0.1283
+Surrey Central Station,Rapid transit,50,4,1,0.1182
+Stadium-Chinatown Station,Rapid transit,48,4,1,0.1561
+Moody Centre Station,Rapid transit,46,8,2,0.1987
+Richmond-Brighouse Station,Rapid transit,44,2,1,0.0158
+Lougheed Town Centre Station,Rapid transit,42,6,2,0.2413
+Coquitlam Central Station,Rapid transit,40,8,2,0.1718
+Commercial-Broadway Station,Rapid transit,38,8,2,0.2034
+Columbia Station,Rapid transit,34,6,1,0.2291
+22nd Street Station,Rapid transit,34,4,1,0.1542
+29th Avenue Station,Rapid transit,34,4,1,0.1072

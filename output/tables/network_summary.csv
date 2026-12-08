@@ -1,0 +1,20 @@
+metric,value
+Nodes,8657
+Edges (all),15391
+Edges (rides only),9992
+Density,0.000205391361088022
+Average in-degree (= out-degree),1.77786762157792
+Average total degree,3.55573524315583
+Max total degree,108
+Weak components,2
+Largest weak component (% nodes),99.688113665242
+Strong components,27
+Largest strong component (% nodes),99.3993300219476
+Average shortest path (hops),30.3267519304397
+Average shortest path (minutes),66.5707910564172
+Global clustering coefficient,0.281997529292854
+Average ride-only degree,2.30842093103847
+Degree assortativity (undirected),0.475057253475625
+ER random graph: average shortest path (hops),14.0789103626461
+ER random graph: clustering coefficient,0.000606428138265616
+"Diameter (minutes, largest strong component)",213.446676903955

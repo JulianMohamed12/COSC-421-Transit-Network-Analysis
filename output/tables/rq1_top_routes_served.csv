@@ -1,0 +1,16 @@
+stop_name,node_mode,routes_served,degree,betweenness
+Coquitlam Central Station @ Bay 10,Bus,16,28,0.0206
+Eastbound W Georgia St @ Granville St,Bus,15,25,0.0018
+Eastbound Logan Ave @ 203A St,Bus,13,8,0.0292
+Northbound 203 St @ Fraser Hwy,Bus,12,8,0.026
+Newton Exchange @ Layover,Bus,12,10,0.0143
+Westbound W Pender St @ Seymour St,Bus,12,24,0.0064
+Eastbound W Pender St @ Seymour St,Bus,12,23,0.0044
+Eastbound W Georgia St @ Denman St,Bus,11,8,0.0487
+Westbound W Georgia St @ Denman St,Bus,11,10,0.0471
+Bridgeport Station @ Bay 1 Unloading Only,Bus,11,15,0.0466
+Surrey Central Station @ Bay 14,Bus,11,31,0.0046
+Southbound White Rock Centre @ Bay 11,Bus,10,21,0.0191
+Eastbound W Georgia St @ Burrard St,Bus,10,18,0.0061
+Westbound W Pender St @ Hamilton St,Bus,10,12,0.0044
+Eastbound W Cordova St @ Homer St,Bus,10,9,0.0042

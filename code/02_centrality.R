@@ -27,6 +27,22 @@ network_summary <- data.table(
             mean_distance(g, weights = E(g)$weight, directed = TRUE, unconnected = TRUE),
             transitivity(as_undirected(g, mode = "collapse"), type = "global"))
 )
+# Random-graph baseline: an Erdos-Renyi graph with the same number of nodes and
+# edges. Shows whether the transit graph is more clustered / has longer paths
+# than chance (it is spatial, so paths should be much longer).
+set.seed(421)
+g_er <- sample_gnm(vcount(g), ecount(g), directed = TRUE)
+network_summary <- rbind(network_summary, data.table(
+  metric = c("Average ride-only degree", "Degree assortativity (undirected)",
+             "ER random graph: average shortest path (hops)", "ER random graph: clustering coefficient",
+             "Diameter (minutes, largest strong component)"),
+  value = c(mean(degree(ride_g, mode = "all")),
+            assortativity_degree(as_undirected(g, mode = "collapse"), directed = FALSE),
+            mean_distance(g_er, directed = TRUE, unconnected = TRUE),
+            transitivity(as_undirected(g_er, mode = "collapse"), type = "global"),
+            diameter(induced_subgraph(g, which(scc$membership == which.max(scc$csize))),
+                     directed = TRUE, weights = E(induced_subgraph(g, which(scc$membership == which.max(scc$csize))))$weight))
+))
 cat("\n--- NETWORK SUMMARY ---\n"); print(network_summary)
 save_table(network_summary, "network_summary")
 
@@ -57,6 +73,11 @@ top_betweenness <- metrics[1:15, .(stop_name, node_mode, routes_served, degree,
                                    betweenness = round(betweenness, 4), articulation)]
 cat("\n--- RQ1: TOP 15 BOTTLENECKS (weighted betweenness) ---\n"); print(top_betweenness)
 save_table(top_betweenness, "rq1_top_betweenness")
+
+top_total_degree <- metrics[order(-degree)][1:15, .(stop_name, node_mode, degree, ride_degree, routes_served,
+                                                    betweenness = round(betweenness, 4))]
+cat("\n--- RQ1: TOP 15 STOPS BY TOTAL DEGREE ---\n"); print(top_total_degree)
+save_table(top_total_degree, "rq1_top_degree")
 
 top_degree <- metrics[order(-routes_served)][1:15, .(stop_name, node_mode, routes_served, degree,
                                                      betweenness = round(betweenness, 4))]
@@ -96,11 +117,17 @@ save_table(hidden, "rq3_hidden_bottlenecks")
 rho <- cor(metrics$routes_served, metrics$closeness, method = "spearman")
 cat(sprintf("Spearman correlation, routes served vs closeness: %.3f\n", rho))
 
+# How strongly do the different centrality measures agree? (Spearman)
+cent_cols <- c("degree", "ride_degree", "routes_served", "betweenness", "closeness")
+cent_cor <- as.data.table(round(cor(metrics[, ..cent_cols], method = "spearman"), 3), keep.rownames = "metric")
+cat("\n--- SPEARMAN CORRELATION BETWEEN CENTRALITY MEASURES ---\n"); print(cent_cor)
+save_table(cent_cor, "centrality_correlations")
+
 # Figures
 p_deg <- ggplot(metrics, aes(degree)) +
   geom_bar(fill = "#2b6cb0") +
   scale_y_log10() +
-  theme_minimal() +
+  theme_minimal(base_size = 13) +
   labs(title = "Degree distribution (all edges)", x = "Total degree", y = "Number of stops (log scale)")
 save_plot(p_deg, "degree_distribution", 7, 4.5)
 
@@ -108,30 +135,47 @@ p_rq3 <- ggplot(metrics, aes(routes_served, closeness, colour = node_mode)) +
   geom_jitter(alpha = 0.35, size = 0.8, width = 0.25, height = 0) +
   geom_point(data = metrics[stop_name %in% hidden$stop_name], colour = "black", shape = 21, size = 2.5) +
   scale_colour_manual(values = c("Bus" = "#8aa1b1", "Rapid transit" = "#d53f3f", "Transfer only" = "grey70")) +
-  theme_minimal() +
+  theme_minimal(base_size = 12) + theme(legend.position = "bottom") +
+  guides(colour = guide_legend(override.aes = list(size = 3, alpha = 1))) +
   labs(title = "RQ3: Routes served vs. harmonic closeness",
        subtitle = "Circled = top hidden bottlenecks (many routes, low closeness)",
        x = "Routes serving the stop", y = "Harmonic closeness (travel-time weighted)", colour = NULL)
-save_plot(p_rq3, "rq3_routes_vs_closeness")
+save_plot(p_rq3, "rq3_routes_vs_closeness", 8, 4.6)
 
-# Geographic network map, nodes sized by betweenness
+# Geographic network map, rapid transit coloured by line, nodes sized by betweenness
+LINE_COLOURS <- c("Bus" = "#b8c4d0", "Expo Line" = "#0033a0", "Millennium Line" = "#e0a800",
+                  "Canada Line" = "#007c9f", "West Coast Express" = "#87189d", "SeaBus" = "#746661")
+line_of <- function(mode, routes) fcase(mode == "Bus", "Bus",
+                                        grepl("Expo", routes), "Expo Line",
+                                        grepl("Millennium", routes), "Millennium Line",
+                                        grepl("Canada", routes), "Canada Line",
+                                        mode == "West Coast Express", "West Coast Express",
+                                        mode == "SeaBus", "SeaBus", default = "Bus")
 el <- as.data.table(as_data_frame(g, what = "edges"))
 coords <- metrics[, .(name, lat, lon)]
 el <- merge(el, coords[, .(from = name, x = lon, y = lat)], by = "from")
 el <- merge(el, coords[, .(to = name, xend = lon, yend = lat)], by = "to")
 el <- el[mode != "Transfer"]
-el[, mode_group := factor(mode_group, levels = c("Bus", "Rapid transit"))]
-setorder(el, mode_group)
+el[, line := factor(line_of(mode, routes), levels = names(LINE_COLOURS))]
+setorder(el, line)
 
+top_b <- metrics[1:15]
+top_b[, label := sub(" Station$", "", stop_name)]
+top_b[, vj := fifelse(label %in% c("Columbia", "Coquitlam Central"), 1.7, -0.7)]   # avoid overlapping labels
 p_map <- ggplot() +
-  geom_segment(data = el, aes(x, y, xend = xend, yend = yend, colour = mode_group,
-                              linewidth = mode_group), lineend = "round") +
-  geom_point(data = metrics[1:15], aes(lon, lat, size = betweenness), colour = "#111111", alpha = 0.8) +
-  geom_text(data = metrics[1:10], aes(lon, lat, label = stop_name), size = 2.4, vjust = -1, check_overlap = TRUE) +
-  scale_colour_manual(values = c("Bus" = "#9fb3c8", "Rapid transit" = "#d53f3f")) +
-  scale_linewidth_manual(values = c("Bus" = 0.25, "Rapid transit" = 0.9), guide = "none") +
-  coord_quickmap() +
-  theme_void() +
-  labs(title = "Metro Vancouver transit network (TransLink GTFS)",
-       subtitle = "Black points = top 15 stops by travel-time betweenness", colour = NULL, size = "Betweenness")
-save_plot(p_map, "network_map_betweenness", 10, 8)
+  geom_segment(data = el, aes(x, y, xend = xend, yend = yend, colour = line,
+                              linewidth = line == "Bus"), lineend = "round") +
+  geom_point(data = top_b, aes(lon, lat, size = betweenness), shape = 21, fill = "#d53f3f",
+             colour = "black", alpha = 0.9) +
+  geom_label(data = top_b[1:8], aes(lon, lat, label = label, vjust = vj), size = 2.6,
+             label.size = 0, fill = alpha("white", 0.75), label.padding = unit(0.1, "lines")) +
+  scale_colour_manual(values = LINE_COLOURS, drop = FALSE) +
+  scale_linewidth_manual(values = c("TRUE" = 0.2, "FALSE" = 1.1), guide = "none") +
+  scale_size_continuous(range = c(2, 6)) +
+  coord_quickmap(xlim = c(-123.28, -122.55), ylim = c(49.00, 49.37)) +
+  theme_void(base_size = 12) +
+  theme(legend.position = "right") +
+  labs(title = "Metro Vancouver transit network (TransLink GTFS, 18 Nov 2026)",
+       subtitle = "Red points = 15 stops with the highest travel-time betweenness",
+       colour = NULL, size = "Betweenness")
+save_plot(p_map, "network_map_betweenness", 9.5, 6.6)

@@ -1,0 +1,51 @@
+step,stop_name,in_static_top50
+1,Lougheed Town Centre Station,TRUE
+2,Columbia Station,TRUE
+3,Commercial-Broadway Station,TRUE
+4,Moody Centre Station,TRUE
+5,Lougheed Station @ Bay 10,FALSE
+6,Marine Drive Station,TRUE
+7,22nd Street Station,TRUE
+8,Lougheed Station @ Bay 6,FALSE
+9,Coquitlam Central Station,TRUE
+10,Maple Meadows Station,TRUE
+11,Westbound Hwy One Offramp @ 156 St,FALSE
+12,Scott Road Station @ Bay 8,FALSE
+13,22nd Street Station @ Unloading Only,FALSE
+14,Maple Meadows Station @ Bay 4,FALSE
+15,Southbound Knight St @ Mitchell Rd,FALSE
+16,Eastbound Miller Rd @ Russ Baker Way,FALSE
+17,Northbound Knight St @ Mitchell Rd,FALSE
+18,Westbound SW Marine Dr @ Granville St,FALSE
+19,Westbound Lougheed Hwy @ Harris Rd,FALSE
+20,Pitt Meadows Station,TRUE
+21,Eastbound St. Johns St @ Elgin St,FALSE
+22,Metrotown Station,TRUE
+23,Brentwood Town Centre Station,TRUE
+24,Burquitlam Station @ Bay 5,FALSE
+25,Eastbound Como Lake Ave @ Custer Court,FALSE
+26,Braid Station @ Bay 1,FALSE
+27,Eastbound Hastings St @ Willingdon Ave,FALSE
+28,Southbound North Rd @ Cameron St,FALSE
+29,Westbound Hastings St @ Willingdon Ave-,FALSE
+30,Eastbound 6th Ave @ 2nd St,FALSE
+31,Brentwood Station @ Bay 5,FALSE
+32,Eastbound 8th Ave @ 6th St,FALSE
+33,Eastbound Columbia St @ 6th St,FALSE
+34,SFU Transportation Centre @ Bay 1,FALSE
+35,Westbound Hastings St @ Sperling Ave,FALSE
+36,Broadway-City Hall Station,TRUE
+37,Northbound Scott Rd @ 64 Ave,FALSE
+38,Northbound 200 St @ 92A Ave,FALSE
+39,Westbound Hwy 10 @ 96 St,FALSE
+40,Burrard Station,TRUE
+41,Vancouver City Centre Station,TRUE
+42,Northbound Seymour St @ Dunsmuir St,FALSE
+43,Joyce-Collingwood Station,TRUE
+44,Granville Station,TRUE
+45,Northbound Willingdon Ave @ Goard Way,FALSE
+46,Bus Loop @ Burnaby City Hall,FALSE
+47,Northbound Canada Way @ Burris St,FALSE
+48,Southbound Hwy 99 Onramp @ Steveston Hwy,FALSE
+49,Southbound Hwy 91 Offramp @ Cliveden Ave,FALSE
+50,Stadium-Chinatown Station,TRUE
